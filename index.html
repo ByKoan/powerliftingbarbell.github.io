@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Cargador de barra IPF</title>
+<meta name="description" content="Cargador de barra de powerlifting en 3D con discos IPF.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section class="stage">
+  <canvas id="c" aria-label="Barra cargada en 3D"></canvas>
+  <div class="read" aria-live="polite"><h1>Cargador de barra IPF</h1><div class="total"><span id="tot"></span><small>kg</small></div><p id="sub"></p></div>
+  <div class="views"><button data-v="q">Perspectiva</button><button data-v="f">Frontal</button><button data-v="m">Manga</button><button data-v="d">Disco</button></div>
+</section>
+<main>
+  <input type="range" id="range" aria-label="Peso total">
+  <div class="row"><button data-add="-10">−10</button><button data-add="-2.5">−2,5</button><input type="number" id="num" aria-label="Peso total en kg"><button data-add="2.5">+2,5</button><button data-add="10">+10</button></div>
+  <div class="row"><button id="col">Topes de 2,5 kg</button><button id="micro">Discos de récord</button></div>
+  <h2>Añadir una pareja de discos</h2>
+  <div class="row" id="discs"></div>
+  <h2>En cada lado, de dentro hacia fuera</h2>
+  <p class="row" id="list"></p>
+  <p class="foot">Arrastra para girar; usa la rueda o dos dedos para acercar. Barra de 20 kg, 2200 mm, eje de 29 mm y mangas de 50 mm, con discos de acero calibrados de estilo competición, sin logotipos. Algunas medidas son aproximadas. Web no afiliada a Eleiko ni a la IPF.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
